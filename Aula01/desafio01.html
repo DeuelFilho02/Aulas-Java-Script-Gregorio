@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>TODAS AS AULAS</title>
+    <meta name="description" content=". . .">
+    <meta name="keywords" content="sites, web, frontend">
+    <meta name="Deuel" content="Deuel Paixão, deuel.filho.02@gmail.com">
+</head>
+
+<body>
+
+  <script>
+    const num1 = prompt("Digite o primeiro número:");
+    const num2 = prompt("Digite o segundo número:");
+    const operacao = prompt("Digite a operação (+ para soma, - para subtração):");
+
+    const n1 = parseInt(num1);
+    const n2 = parseInt(num2);
+
+    let resultado;
+
+    if (operacao === "+") {
+      resultado = n1 + n2;
+    } else if (operacao === "-") {
+      resultado = n1 - n2;
+    } else {
+      resultado = "Operação inválida";
+    }
+
+    alert("Resultado: " + resultado);
+  </script>
+
+</body>
+</html>

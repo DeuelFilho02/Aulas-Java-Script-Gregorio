@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="stylesheet" href="css/style.css">
+    <title>DESAFIO 01 - JAVA SCRIPT</title>
+    <meta name="description" content=". . .">
+    <meta name="keywords" content="sites, web, frontend">
+    <meta name="Deuel" content="Deuel Paixão, deuel.filho.02@gmail.com">
+
+</head>
+
+<body>
+    <h1><mark>MANIPULANDO ELEMENTOS (TAGS) </mark> DO HTML ATRAVÉS DO JS</h1>
+    <hr>
+    <div>
+        <p>ESTAMOS APRENDENDO JAVASCRIPT</p>
+        <hr>
+        <p>Aprender é Muito Legal</p>
+        <p>A TURMA DO DEV É ESPETACULAR DEMAIS!</p>
+
+    </div>
+    <script>
+        const tags_p = document.getElementsByTagName('p');
+        console.log("MINHAS TAGS <p> ", tags_p);
+        let tag_p_1 = tags_p[0]
+        let tag_p_2 = tags_p[1]
+        let tag_p_3 = tags_p[2]
+
+
+
+        tag_p_1.style.backgroundColor = "green";
+        tag_p_1.style.color = "white";
+        tag_p_2.style.backgroundColor = "black";
+        tag_p_2.style.color = "purple";
+        tag_p_3.style.backgroundColor = "pink";
+        tag_p_3.style.color = "blue";
+
+        const tags_div = document.getElementsByTagName('div');
+        let tag_div_1 = tags_div[0]
+
+        tag_div_1.style.border="5px" ;
+        tag_div_1.style.borderStyle="solid" ;
+        tag_div_1.style.borderColor="red" ;
+        tag_div_1.style.backgroundColor="gold";
+
+        const tags_body = document.getElementsByTagName('body');
+        let tag_body_1 = tags_body[0]
+
+        tag_body_1.style.backgroundColor = "green"
+
+    </script>
+
+</body>
+
+
+</html>
